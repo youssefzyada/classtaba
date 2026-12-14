@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index_1</title>
+</head>
+
+<body style="Font-size:25px; padding: 15xp 30xp;">
+
+    <br><br><br><br><br><br>
+<h1 align="center" style="color:blue;">الاسم الثنائي</h1>
+    <div align="center">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+        style="Font-size:25px; padding: 15xp 30xp; background-color: black; color: white;">
+<br>
+	<br>
+        <button onclick="login()" style="Font-size:20px; padding: 10xp 25xp;">Login</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script style="Font-size:25px; padding: 15xp 30xp;"> 
+
+        function login() {
+
+            let name = document.getElementById("name").value.trim();
+
+            let allowedNames = [
+               "أحمد سرحان",
+"أدم إبراهيم",
+"أدم محمد",
+"أنس عمرو",
+"حمزة جودة",
+"صلاح وليد",
+"علي حسام",
+"فهد اشرف",
+"كمال عمرو",
+"مالك جابر",
+"مالك محمد",
+"مالك محمود",
+"محمد خالد",
+"محمد هاني",
+"محمود عبدالله",
+"مصطفى هاني",
+"ياسين احمد",
+"ياسين محمد",
+"يوسف احمد",
+"يوسف احمد",
+"ابيسل محمد",
+"جنى اشرف",
+"روميساء احمد",
+"ريتاج مجدي",
+"سلمى سيد",
+"فاطمة محمد",
+"فريدة ياسر",
+"كاران فادي",
+"كنزي فرج",
+"ندى ابوالدهب",   ];
+
+            if (allowedNames.includes(name)) {
+
+                localStorage.setItem("username", name);
+
+                window.location.href = "kkk.html";
+
+            } else {
+
+                document.getElementById("message").innerHTML =
+                    "❌ الاسم غير مسموح له بالدخول";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

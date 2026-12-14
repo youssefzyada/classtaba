@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>teacher</title>
+	</head>
+	<body>
+		<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index_1</title>
+</head>
+
+<body>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <div align="center">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+        >
+
+        <br><br>
+
+        <input
+            type="password"
+            id="code"
+            placeholder="Code"
+            maxlength="4"
+        >
+
+        <br><br>
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+
+        function login() {
+
+            let name = document.getElementById("name").value.trim();
+            let code = document.getElementById("code").value.trim();
+
+            let users = {
+                "وليد عبد اللطيف": "3532",
+                "ولاء": "5922",
+                "رفعت مصطفى": "0003",
+                "نورا الشافعي": "5672",
+                "وائل صلاح": "6586"
+            };
+
+            if (users[name] === code) {
+
+                localStorage.setItem("username", name);
+
+                window.location.href = "home.html";
+
+            } else {
+
+                document.getElementById("message").innerHTML =
+                    "❌ الاسم أو الكود غير صحيح";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+	</body>
+</html>

@@ -1,0 +1,301 @@
+<DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .student {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 8px;
+        }
+        .buttons {
+            display: flex;
+            gap: 5px;
+        }
+        button {
+            padding: 5px 10px;
+        }
+        p {
+            font-size: 18px;
+        }
+        .edit {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+	<button><a href="home.html">رجوع</a></button>
+<div class="container">
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>أحمد سرحان</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ادم إبراهيم</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ادم محمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>انس عمرو</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>حمزه جوده</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>صلاح وليد</p>
+    </div>
+    <!-- علي حسام - متظبط -->
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>علي حسام</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>فهد اشرف</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>كمال عمرو</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>مالك جابر</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>مالك محمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>مالك محمود</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>محمد خالد عرفه</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>محمد هاني</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>محمود عبدالله</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>مصطفى هاني</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ياسين احمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ياسين محمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>يوسف احمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>يوسف احمد فوزي</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ايسل محمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>جنى اشرف</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>روميساء احمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ريتاج مجدي</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>سلمى سيد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>فاطمة محمد</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>فريدة ياسر</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>كاران فادي</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>كنزي فرج</p>
+    </div>
+    <div class="student">
+        <div class="buttons">
+            <button onclick="choose(this, 'green')">حضور✅</button>
+            <button onclick="choose(this, 'red')">غياب❌</button>
+            <button class="edit" onclick="edit(this)">تعديل✏️</button>
+        </div>
+        <p>ندى ابوالذهب</p>
+    </div>
+</div>
+<script>
+function choose(button, color) {
+    let buttons = button.parentElement;
+    let student = buttons.parentElement.querySelector("p");
+    // تغيير لون الاسم
+    student.style.color = color;
+    // إخفاء حضور وغياب
+    buttons.children[0].style.display = "none";
+    buttons.children[1].style.display = "none";
+    // إظهار تعديل
+    buttons.children[2].style.display = "inline";
+}
+function edit(button) {
+    let buttons = button.parentElement;
+    // إظهار حضور وغياب
+    buttons.children[0].style.display = "inline";
+    buttons.children[1].style.display = "inline";
+    // إخفاء تعديل
+    buttons.children[2].style.display = "none";
+}
+</script>
+</body>
+</html>
